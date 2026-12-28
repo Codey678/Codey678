@@ -1,0 +1,4 @@
+# IsleSim render outputs and intermediate frames
+**/build/
+__pycache__/
+*.pyc
